@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: test-mongodb-upsert
+  config:
+    import: optional:file:./config.yaml
+  data:
+    mongodb:
+      uri: ${MONGO_URI:mongodb://localhost:27017/test}
+
+server:
+  port: 8080
